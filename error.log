@@ -1,0 +1,2 @@
+[Thu Aug 02 12:32:52.969338 2018] [:error] [pid 32715] [client 198.12.95.230:53056] script '/var/www/firstbreath/xmlrpc.php' not found or unable to stat
+[Sun Aug 05 03:36:42.220657 2018] [:error] [pid 15000] [client 23.239.8.224:56588] script '/var/www/firstbreath/xmlrpc.php' not found or unable to stat
